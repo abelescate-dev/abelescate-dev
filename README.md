@@ -20,7 +20,7 @@
 
 ## About Me
 
-I am a Software Developer with over 5 years of experience in software development, specializing in Java backend development, enterprise applications, REST APIs, and microservices.
+I am a Software Developer with over 7 years of experience in software development, specializing in Java backend development, enterprise applications, REST APIs, and microservices.
 
 I have experience developing and maintaining enterprise software solutions, integrating systems, managing relational databases, and working with continuous integration and deployment tools.
 
